@@ -97,6 +97,14 @@
 ## Projects
 
 <p>
+  <a href="https://github.com/Laihu08/ProofPR#readme"><img src="https://raw.githubusercontent.com/Laihu08/ProofPR/main/docs/assets/proofpr-banner.png" alt="ProofPR: before-and-after test evidence for pull requests" width="49%"></a>
+  <a href="https://github.com/Laihu08/retake#readme"><img src="https://raw.githubusercontent.com/Laihu08/retake/main/docs/assets/retake-hero.png" alt="Retake: recover from a coding agent’s last good checkpoint" width="49%"></a>
+</p>
+
+- **[ProofPR](https://github.com/Laihu08/ProofPR)** compares before-and-after test reports so reviewers can see whether the same test failed before the fix and passed after it. [Try the demo](https://github.com/Laihu08/ProofPR#try-the-demo)
+- **[Retake](https://github.com/Laihu08/retake)** helps you recover when a coding agent goes off track. Find the last good Git checkpoint and recover it in a separate worktree without changing your current workspace. [See it run](https://github.com/Laihu08/retake#see-it-run)
+
+<p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-multi-agent-dark.svg">
     <img alt="LLM Multi-Agent Planning System" src="assets/card-multi-agent-light.svg" width="49%">
