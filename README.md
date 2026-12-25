@@ -31,7 +31,7 @@
 <!-- oss-contributions:start -->
 ## Open-source contributions
 
-<p><img src="https://img.shields.io/badge/Pull_requests-44-0969da?style=for-the-badge" alt="44 pull requests">&nbsp;<img src="https://img.shields.io/badge/Merged-24-8250df?style=for-the-badge" alt="24 merged">&nbsp;<img src="https://img.shields.io/badge/Open-20-1f883d?style=for-the-badge" alt="20 open">&nbsp;<img src="https://img.shields.io/badge/Projects-29-57606a?style=for-the-badge" alt="29 projects">&nbsp;<a href="https://github.com/Laihu08"><img src="https://img.shields.io/badge/Contributions_(last_year)-1173-f78166?style=for-the-badge" alt="1173 contributions in the last year"></a></p>
+<p><img src="https://img.shields.io/badge/Pull_requests-44-0969da?style=for-the-badge" alt="44 pull requests">&nbsp;<img src="https://img.shields.io/badge/Merged-24-8250df?style=for-the-badge" alt="24 merged">&nbsp;<img src="https://img.shields.io/badge/Open-20-1f883d?style=for-the-badge" alt="20 open">&nbsp;<img src="https://img.shields.io/badge/Projects-29-57606a?style=for-the-badge" alt="29 projects">&nbsp;<a href="https://github.com/Laihu08"><img src="https://img.shields.io/badge/Contributions_(last_year)-1176-f78166?style=for-the-badge" alt="1176 contributions in the last year"></a></p>
 
 <table>
 <tr><th>Project</th><th>Issue</th><th>Fix</th><th>Status</th></tr>
