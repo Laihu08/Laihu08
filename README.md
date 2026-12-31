@@ -109,7 +109,7 @@
 
 | | |
 |---|---|
-| **2 patent inventions** | Co-inventor in smart assistive technology. Sitting-pressure detection: [granted in Taiwan](https://patents.google.com/patent/TWI909827B/en). Sitting-posture adjustment: pending in [Europe](https://patents.google.com/patent/EP4775187A1/en) and [China](https://patents.google.com/patent/CN122070870A/en). |
+| **2 patent inventions** | Co-inventor in smart assistive technology. Sitting-pressure detection: [Taiwan](https://patents.google.com/patent/TWI909827B/en). Sitting-posture adjustment: [Europe](https://patents.google.com/patent/EP4775187A1/en) and [China](https://patents.google.com/patent/CN122070870A/en). |
 | **2025 Taiwan Excellence Award** | For contributions to sensor-driven innovation. |
 
 <br>
